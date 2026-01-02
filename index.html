@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Forchetta</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+  <!-- My Style -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar start -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">La<span>Forchetta</span>.</a>
+
+    <div class="navbar-nav">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#products">Produk</a>
+      <a href="#reservation">Reservation</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="navbar-extra">
+      <a href="#" id="search-button"><i data-feather="search"></i></a>
+      <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
+      <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+    </div>
+
+    <!-- Search Form start -->
+    <div class="search-form">
+      <input type="search" id="search-box" placeholder="search here...">
+      <label for="search-box"><i data-feather="search"></i></label>
+    </div>
+    <!-- Search Form end -->
+
+    <div class="shopping-cart">
+      <div class="cart-summary">
+        <p id="cart-total">Total: IDR 0</p>
+        <a href="#" id="checkout-btn" class="checkout-btn">Checkout</a>
+      </div>
+      
+
+  </nav>
+  <!-- Navbar end -->
+
+  <!-- Hero Section start -->
+  <section class="hero" id="home">
+    <main class="content">
+      <h1>Selamat Datang di <span>La Forchetta</span></h1>
+      <p>Rasakan pasta otentik Italia, dimasak segar setiap hari dengan bahan pilihan.</p>
+      <a href="#menu" class="cta">beli sekarang</a>
+      <a href="#reservation" class="cta">Pesan Meja</a>
+    </main>
+</section>
+  <!-- Hero Section end -->
+
+  <!-- About Section start -->
+  <section id="about" class="about">
+    <h2><span>Tentang</span>Kami</h2>
+
+    <div class="row">
+      <div class="about-img">
+        <img src="img/aboute.png" alt="Tentang Kami">
+      </div>
+      <div class="content">
+        <h2>Kenapa Memilih La Forchetta?</h2>
+        <p>
+          Di La Forchetta, setiap hidangan dibuat dengan bahan segar dan resep autentik khas Italia.
+          Kami mengutamakan kualitas, rasa, dan pengalaman makan yang hangat untuk membuat setiap kunjungan terasa istimewa.
+      </p>
+        <p>Kami percaya makanan yang baik berasal dari bahan yang baik. Karena itu, semua pasta dan saus kami dibuat fresh setiap hari untuk memastikan rasa yang benar-benar memuaskan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section end -->
+
+  <!-- Menu Section start -->
+  
+  <section id="menu" class="menu">
+    <h2><span>Menu</span> Kami</h2>
+    <p>Kami menghadirkan berbagai pilihan pasta autentik khas Italia yang dibuat dari bahan segar dan resep tradisional. Setiap menu diracik dengan penuh perhatian untuk memberikan rasa terbaik kepada Anda.
+    </p>
+
+    <div class="row">
+      <div class="menu-card">
+        <img src="img/menu/karbonara [FB73A59].png" alt="Spaghetti Carbonara" class="menu-card-img">
+        <h3 class="menu-card-title">- Spaghetti Carbonara -</h3>
+        <p class="menu-card-price">IDR 45K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/menu/alfredo [4062E58].png" alt="Fettuccine Alfredo" class="menu-card-img">
+        <h3 class="menu-card-title">- Fettuccine Alfredo -</h3>
+        <p class="menu-card-price">IDR 50K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/menu/arrabbiata [2DAB426].png" alt="Penne Arrabbiata" class="menu-card-img">
+        <h3 class="menu-card-title">- Penne Arrabbiata -</h3>
+        <p class="menu-card-price">IDR 40K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/menu/arrabbiata [CC55E2A].png" alt="Lasagna Bolognese" class="menu-card-img">
+        <h3 class="menu-card-title">- Lasagna Bolognese -</h3>
+        <p class="menu-card-price">IDR 55K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/menu/pesto [B58C9B9].png" alt="Pesto Linguine" class="menu-card-img">
+        <h3 class="menu-card-title">- Pesto Linguine -</h3>
+        <p class="menu-card-price">IDR 48K</p>
+      </div>
+      <div class="menu-card">
+        <img src="img/menu/pesto [BE235BF].png" alt="Garlic Bread & Bruschetta" class="menu-card-img">
+        <h3 class="menu-card-title">- Garlic Bread & Bruschetta -</h3>
+        <p class="menu-card-price">IDR 20K</p>
+      </div>
+    </div>
+  </section>
+  <!-- Menu Section end -->
+   
+  
+
+  <!-- Products Section start -->
+  <section class="products" id="products">
+    <h2><span>Produk Unggulan</span> Kami</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  
+    <div class="row">
+  
+      <!-- PRODUCT 1 -->
+      <div class="product-card" data-id="1">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-10-42-952.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Lumina -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+            <i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 100K</div>
+        </div>
+      </div>
+  
+      <!-- PRODUCT 2 -->
+      <div class="product-card" data-id="2">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-11-28-541.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Pasta -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 250K</div>
+        </div>
+      </div>
+  
+      <!-- PRODUCT 3 -->
+      <div class="product-card" data-id="3">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-12-07-395.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Saus Tomato -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+          </div>
+          <div class="product-price">IDR 300K</div>
+        </div>
+      </div>
+  
+      <!-- PRODUCT 4 -->
+      <div class="product-card" data-id="4">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-12-53-329.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Pasta premium -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 150K</div>
+        </div>
+      </div>
+  
+      <!-- PRODUCT 5 -->
+      <div class="product-card" data-id="5">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-13-38-265.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Anmara -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+          </div>
+          <div class="product-price">IDR 50K</div>
+        </div>
+      </div>
+  
+      <!-- PRODUCT 6 -->
+      <div class="product-card" data-id="6">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/products/Picsart_25-12-22_02-14-07-772.jpg">
+        </div>
+        <div class="product-content">
+          <h3>- Suimin -</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+            <i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 100K</div>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+  
+  <!-- Products Section end -->
+
+  <section id="product-detail" class="detail hidden">
+    <img id="detail-img">
+    <h2 id="detail-title"></h2>
+    <p id="detail-desc"></p>
+  </section>
+  
+  
+
+  <!-- RESERVATION -->
+  <section id="reservation" class="contact">
+    <h2><span>Reservation</span></h2>
+    <p>Pesan meja Anda dengan mudah.</p>
+
+    <div class="row">
+      <form>
+        <div class="input-group">
+          <i data-feather="user"></i>
+          <input type="text" placeholder="Nama">
+        </div>
+        <div class="input-group">
+          <i data-feather="phone-call"></i>
+          <input type="phone-call" placeholder="No">
+        </div>
+        <div class="input-group">
+          <i data-feather="table"></i>
+          <input type="table" placeholder="Meja">
+        </div>
+        <div class="input-group">
+          <i data-feather="clock"></i>
+          <input type="clock" placeholder="Jam">
+        </div>
+        <div class="input-group">
+          <i data-feather="calendar"></i>
+          <input type="date">
+        </div>
+        <button type="submit" class="btn">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  
+    <!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2><span>Kontak </span>Kami</h2>
+  <p>Hubungi kami untuk informasi dan kerja sama.</p>
+
+  <div class="row">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3551.492178821299!2d-80.26086678936468!3d27.109303651517482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88dedb5c365309d1%3A0x128e007d13185409!2sLa%20Forchetta%20Italian%20Restaurant!5e0!3m2!1sen!2sid!4v1766238890053!5m2!1sen!2sid"
+      class="map" allowfullscreen loading="lazy"></iframe>
+
+    <form>
+      <h3>Informasi Restoran</h3>
+      <p>📍 Via Roma No.12, Italy</p>
+      <p>📞 +39 123 456 789</p>
+      <p>✉️ info@laforchetta.com</p>
+    </form>
+  </div>
+</section>
+
+  <!-- Contact Section end -->
+
+  <!-- Footer start -->
+  <footer>
+    <div class="socials">
+      <a href="https://share.google/sgaUymFxGiT8r4ycC"><i data-feather="instagram"></i></a>
+      <a href="https://share.google/3o1XRZ5VyR3vMYeVB"><i data-feather="twitter"></i></a>
+      <a href="https://share.google/Oi6vvKGkcfDT2xp63"><i data-feather="facebook"></i></a>
+      <a href="https://share.google/Oi6vvKGkcfDT2xp63"><i data-feather="youtube"></i></a>
+
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="">Moh Rofiki</a>. | &copy; 2025.</p>
+    </div>
+  </footer>
+  <!-- Footer end -->
+
+  <!-- Modal Box Item Detail start -->
+  <div class="modal" id="item-detail-modal">
+    <div class="modal-container">
+      <a href="#" class="close-icon"><i data-feather="x"></i></a>
+      <div class="modal-content">
+        <img id="modal-img" src="img/products/1.jpg" alt="Product">
+  
+        <div class="product-content">
+          <h3 id="modal-title">Product</h3>
+  
+          <p id="modal-desc">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          </p>
+  
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star" class="star-full"></i>
+            <i data-feather="star"></i>
+          </div>
+  
+          <div class="product-price" id="modal-price">
+            IDR 30K <span>IDR 55K</span>
+          </div>
+  
+          <a href="#"><i data-feather="shopping-cart"></i>add<span></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  <!-- Modal Box Item Detail end -->
+
+  
+  <!-- Feather Icons -->
+  <script>
+    feather.replace()
+  </script>
+
+  <!-- My Javascript -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
